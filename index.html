@@ -701,40 +701,10 @@
             const yourName = prompt("What's your name?", "Your Love");
             if (yourName) {
                 document.getElementById('signature').innerHTML = `Love always,<br>${yourName} 💋`;
-            }
-            
-            // Add romantic background music option
-            const musicChoice = confirm("Would you like to add romantic music? (Click OK for Yes, Cancel for No)");
-            if (musicChoice) {
-                // Note: Due to browser policies, music needs user interaction
-                // We'll create a play button instead
-                createMusicButton();
-            }
+            } 
         };
         
-        function createMusicButton() {
-            const musicBtn = document.createElement('button');
-            musicBtn.innerHTML = '🎵 Play Romantic Music 🎵';
-            musicBtn.style.position = 'fixed';
-            musicBtn.style.top = '20px';
-            musicBtn.style.right = '20px';
-            musicBtn.style.padding = '10px 20px';
-            musicBtn.style.background = 'linear-gradient(45deg, #FF1493, #FF69B4)';
-            musicBtn.style.color = 'white';
-            musicBtn.style.border = 'none';
-            musicBtn.style.borderRadius = '25px';
-            musicBtn.style.cursor = 'pointer';
-            musicBtn.style.zIndex = '1000';
-            musicBtn.style.fontSize = '16px';
-            musicBtn.style.boxShadow = '0 5px 15px rgba(0,0,0,0.3)';
-            
-            musicBtn.onclick = function() {
-                alert("🎵 Romantic music would play here! You can add an audio file by uncommenting the audio code. 🎵");
-                // To add actual music, uncomment and add your audio file:
-                // const audio = new Audio('your-romantic-song.mp3');
-                // audio.play();
-            };
-            
+         
             document.body.appendChild(musicBtn);
         }
         
@@ -767,4 +737,5 @@
         });
     </script>
 </body>
+
 </html>
